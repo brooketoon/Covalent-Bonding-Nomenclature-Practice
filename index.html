@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covalent Compound Naming Practice</title>
+<style>
+:root{
+  --maroon:#8C1D40;--maroon-dark:#6B1530;--gold:#FFC627;--gold-dark:#E0AC0F;
+  --paper:#FAF7F2;--panel:#FFFFFF;--ink:#211E1E;--ink-soft:#5B5654;--line:#E4DDD3;
+  --good:#1E6455;--good-bg:#E4F3EF;--bad:#B3261E;--bad-bg:#FBE9E7;--focus:#1B5FB3;
+  --teal:#3C6E71;--teal-bg:#E7F0F0;--blue:#365F91;--blue-bg:#EAF0F7;--purple:#6B4C7A;--purple-bg:#F1EBF4;
+  --radius:16px;--display:'Space Grotesk','Segoe UI',sans-serif;--body:'Inter','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono','Courier New',monospace;
+}
+*{box-sizing:border-box}html,body{margin:0;padding:0}body{background:var(--paper);color:var(--ink);font-family:var(--body);line-height:1.5;-webkit-font-smoothing:antialiased}
+button,input{font:inherit}button{touch-action:manipulation}:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:8px;top:-60px;background:var(--maroon);color:#fff;padding:10px 16px;border-radius:8px;z-index:1000}.skip-link:focus{top:8px}
+.app-header{background:var(--maroon);color:#fff;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.mark{width:40px;height:40px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--maroon-dark);font-family:var(--mono);font-weight:800;flex:0 0 auto}.brand h1{font-family:var(--display);font-size:1.22rem;margin:0;color:#fff}.brand p{margin:2px 0 0;color:#F4DCE5;font-size:.82rem}
+.header-actions{display:flex;gap:8px;flex-wrap:wrap}.header-btn{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer}.header-btn:hover{background:rgba(255,255,255,.1)}
+main{max-width:1020px;margin:0 auto;padding:24px 18px 70px}.screen{display:none}.screen.active{display:block}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}.card+.card{margin-top:16px}
+h2,h3,h4{font-family:var(--display);margin:0}.eyebrow{font-family:var(--display);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--maroon);margin:0 0 8px}
+.hero{padding:30px}.hero h2{font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.08;max-width:780px}.hero .lede{font-size:1.06rem;color:var(--ink-soft);max-width:760px;margin:14px 0 0}.intro-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 4px}.intro-step{border:1px solid var(--line);border-radius:13px;padding:14px;background:#fff}.intro-step-num{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--maroon);color:#fff;font-weight:900;margin-bottom:8px}.intro-step strong{display:block;font-family:var(--display);font-size:1rem}.intro-step span{display:block;color:var(--ink-soft);font-size:.88rem;margin-top:3px}.intro-note{margin:14px 0 2px;color:var(--ink-soft);font-size:.92rem}.hero .btn-row{margin-top:18px}
+details.info{background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:12px}details.info summary{cursor:pointer;padding:13px 16px;font-weight:800;font-family:var(--display);color:var(--maroon)}details.info .details-body{padding:0 16px 15px;color:var(--ink-soft)}details.info p{margin:8px 0}
+.btn{border:2px solid transparent;border-radius:11px;min-height:44px;padding:10px 17px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn-primary{background:var(--maroon);color:#fff}.btn-primary:hover{background:var(--maroon-dark)}.btn-gold{background:var(--gold);color:var(--maroon-dark)}.btn-gold:hover{background:var(--gold-dark)}.btn-ghost{background:#fff;color:var(--maroon);border-color:var(--maroon)}.btn-ghost:hover{background:#FBEFF3}.btn-soft{background:#F3EFEB;color:var(--ink);border-color:var(--line)}.btn:disabled{opacity:.45;cursor:not-allowed}.btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.progress-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}.problem-count{display:inline-flex;align-items:center;min-height:32px;padding:6px 12px;border-radius:999px;background:#FFF1B8;border:1px solid #E8CF76;color:var(--maroon-dark);font-family:var(--display);font-weight:800;font-size:.8rem}.section-badge{display:inline-flex;align-items:center;min-height:32px;padding:6px 12px;border-radius:999px;font-family:var(--display);font-weight:800;font-size:.8rem}.section-one{background:var(--teal-bg);color:#244C4E;border:1px solid #A6C6C7}.section-both{background:var(--blue-bg);color:#294D77;border:1px solid #B2C7DD}.section-polish{background:var(--purple-bg);color:#5A3C68;border:1px solid #CDBBD5}.section-mixed{background:#F2EEE8;color:#4F4741;border:1px solid #CFC5BA}.support-badge{font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);font-weight:800}
+.practice-card{padding:22px}.problem-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:start}.problem-head h2{font-size:1.35rem}.problem-head p{margin:6px 0 0;color:var(--ink-soft)}.formula-card{min-width:170px;background:var(--maroon);color:#fff;border-radius:14px;padding:15px 18px;text-align:center}.formula-label{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:#F3D7E1;font-weight:800}.formula{font-family:var(--mono);font-size:2rem;font-weight:800;line-height:1.2;margin-top:3px}.formula sub{font-size:.6em;vertical-align:-.25em}.formula.name-prompt{font-family:var(--body);font-size:1.08rem;line-height:1.3;max-width:260px}
+.workspace{margin-top:20px;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(260px,.82fr);gap:18px;align-items:start}.workspace-full{grid-column:1/-1;min-width:0}.panel{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff}.panel h3{font-size:1.02rem}.panel .sub{font-size:.9rem;color:var(--ink-soft);margin:4px 0 14px}.mini-label{font-size:.78rem;font-weight:800;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em}
+.element-read{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.element-read.single{grid-template-columns:1fr}.element-card{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#FBFAF8}.element-card .symbol{font-family:var(--mono);font-size:1.35rem;font-weight:900}.element-card .count{display:inline-block;margin-left:7px;padding:2px 8px;border-radius:999px;background:#EEE9E3;font-weight:800;font-size:.78rem}.element-card .name{display:block;color:var(--ink-soft);font-size:.86rem;margin-top:2px}
+.step-block{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}.step-block:first-of-type{border-top:0;padding-top:0}.step-title{font-family:var(--display);font-weight:850;margin-bottom:5px}.step-help{font-size:.88rem;color:var(--ink-soft);margin:0 0 10px}.locked-step{opacity:.48}.reveal-note{margin-top:13px;border:2px solid #B89A56;border-radius:12px;background:#FFF8E8;padding:12px 14px}.reveal-note strong{font-family:var(--display)}
+.tile-bank{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.prefix-tile{min-height:44px;border:2px solid #B9B1AA;background:#fff;border-radius:10px;padding:8px 12px;font-weight:800;cursor:grab;color:var(--ink)}.prefix-tile[aria-pressed="true"]{border-color:var(--focus);box-shadow:0 0 0 2px rgba(27,95,179,.15);background:#F1F6FC}.prefix-tile:active{cursor:grabbing}.prefix-tile.no-prefix{font-style:italic}
+.name-builder{display:grid;gap:10px;margin-top:12px}.word-builder{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap}.drop-zone{min-width:112px;min-height:54px;border:2px dashed #A69C94;background:#FBF9F6;border-radius:12px;padding:8px 11px;font-weight:800;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;text-align:center}.drop-zone.filled{border-style:solid;border-color:var(--teal);background:var(--teal-bg);color:var(--ink)}.fixed-piece{min-height:54px;border:1px solid var(--line);background:#F5F2EE;border-radius:12px;padding:8px 12px;font-weight:850;display:grid;place-items:center}.join-mark{align-self:center;color:var(--ink-soft);font-weight:900}.choice-row{display:flex;gap:9px;flex-wrap:wrap;margin-top:9px}.choice-btn{min-height:44px;border:2px solid #AFA69F;background:#fff;border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer}.choice-btn.selected{border-color:var(--focus);background:#F1F6FC}
+.preview{margin-top:14px;border-radius:12px;background:#F5F2EE;border:1px solid var(--line);padding:12px 14px}.preview-label{font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-soft);font-weight:800}.preview-name{font-family:var(--display);font-size:1.15rem;font-weight:800;margin-top:3px}.placeholder{color:#8D8580}.word-polish{margin-top:15px;border:2px solid #C9B7D2;background:#F7F0FA;border-radius:13px;padding:14px}.word-equation{font-family:var(--mono);font-weight:850;margin:7px 0 3px}.polish-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}.polish-btn{min-height:48px;border:2px solid #AFA69F;background:#fff;border-radius:10px;padding:9px 12px;font-weight:850;cursor:pointer}.polish-btn.selected{border-color:var(--focus);background:#F1F6FC}
+.prefix-ref{margin-top:12px;border:1px solid var(--line);border-radius:11px;background:#FBFAF8}.prefix-ref summary{cursor:pointer;padding:10px 12px;font-weight:800;color:var(--maroon)}.prefix-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:0 12px 12px}.prefix-ref-item{border:1px solid var(--line);border-radius:8px;padding:7px 8px;background:#fff;text-align:center}.prefix-ref-item strong{display:block}.prefix-ref-item span{font-size:.77rem;color:var(--ink-soft)}
+.answer-wrap{margin-top:18px}.answer-wrap label{display:block;font-weight:800;margin-bottom:6px}.answer-input{width:100%;min-height:48px;border:2px solid #8A817A;border-radius:10px;padding:10px 12px;font-size:1rem;background:#fff}.input-help{font-size:.84rem;color:var(--ink-soft);margin-top:6px}
+.feedback{display:none;margin-top:16px;border-radius:12px;padding:13px 15px;border:1px solid transparent}.feedback.show{display:block}.feedback.good{background:var(--good-bg);border-color:#9BCBBF;color:#164D42}.feedback.bad{background:var(--bad-bg);border-color:#E4A6A1;color:#7D1A15}.feedback strong{font-family:var(--display)}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.hint-box{display:none;margin-top:12px;border-left:4px solid var(--gold);background:#FFF9DF;border-radius:0 10px 10px 0;padding:11px 14px}.hint-box.show{display:block}.hint-box p{margin:0}.success-name{font-family:var(--display);font-size:1.25rem;font-weight:900;margin-top:6px}
+.result-meta{font-size:.8rem;color:var(--ink-soft);margin-top:3px}.report-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 18px}.summary-card{border:1px solid var(--line);border-radius:12px;padding:13px;background:#FBFAF8}.summary-card span{display:block;color:var(--ink-soft);font-size:.8rem}.summary-card strong{display:block;font-family:var(--display);font-size:1.35rem;margin-top:3px}.skill-snapshot{border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:18px}.skill-snapshot h3{margin-bottom:8px}.skill-row{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-top:1px solid var(--line)}.skill-row:first-of-type{border-top:0}.skill-row span{text-align:right;color:var(--ink-soft)}.report-heading{margin:4px 0 10px}.prompt-text{font-family:var(--body);font-weight:800}.export-grid{display:grid;gap:10px;margin-top:18px}.export-item{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;grid-template-columns:90px 170px minmax(0,1fr);gap:12px;align-items:center}.export-item .f{font-family:var(--mono);font-weight:800}.export-item .answer{font-weight:800}.complete-banner{background:var(--good-bg);border:1px solid #9BCBBF;border-radius:14px;padding:16px 18px;margin-bottom:16px}.complete-banner h2{color:#174F43}.complete-banner p{margin:5px 0 0;color:#315E55}
+.modal-overlay{position:fixed;inset:0;background:rgba(30,24,26,.55);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}.modal-overlay.show{display:flex}.modal{width:min(520px,100%);max-height:90%;overflow:auto;background:#fff;border-radius:16px;padding:22px;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.22)}.modal.wide{width:min(1120px,100%)}.modal h3{font-size:1.2rem}.modal input{width:100%;min-height:46px;margin-top:10px;border:2px solid #8A817A;border-radius:10px;padding:9px 11px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;flex-wrap:wrap;margin-top:16px}.periodic-scroll{overflow-x:auto;margin-top:14px;padding-bottom:4px}.periodic-grid{display:grid;grid-template-columns:repeat(18,48px);grid-auto-rows:54px;gap:3px;min-width:915px}.pt-cell{border:1px solid #CFC6BE;border-radius:6px;background:#FBFAF8;padding:3px;text-align:center;display:flex;flex-direction:column;justify-content:center}.pt-cell .z{font-size:.56rem;color:#6E6762}.pt-cell .sym{font-family:var(--mono);font-weight:900;font-size:.92rem;line-height:1}.pt-cell .nm{font-size:.48rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.pt-gap{visibility:hidden}.f-row-label{grid-column:1 / span 3;display:flex;align-items:center;justify-content:flex-end;padding-right:7px;font-size:.72rem;font-weight:800;color:var(--ink-soft)}
+.app-footer{text-align:center;color:var(--ink-soft);font-size:.82rem;padding:10px 16px 30px}
+@media(max-width:900px){.report-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.app-header{padding:14px 16px}.brand p{display:none}main{padding:16px 12px 60px}.card,.hero,.practice-card{padding:18px}.problem-head{grid-template-columns:1fr}.formula-card{min-width:0;width:100%}.workspace{grid-template-columns:1fr}.element-read{grid-template-columns:1fr 1fr}.prefix-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.report-summary{grid-template-columns:1fr}.skill-row{display:block}.skill-row span{display:block;text-align:left;margin-top:3px}.export-item{grid-template-columns:1fr}.polish-options{grid-template-columns:1fr}.drop-zone{min-width:120px;flex:1}}
+@media(max-width:650px){.intro-path{grid-template-columns:1fr}.intro-step{display:grid;grid-template-columns:34px 1fr;column-gap:10px;align-items:center}.intro-step-num{margin:0;grid-row:1/3}.intro-step span{margin-top:1px}}
+@media(max-width:430px){.header-actions{width:100%}.header-btn{flex:1}.btn-row,.controls{flex-direction:column}.btn-row .btn,.controls .btn{width:100%}.element-read{grid-template-columns:1fr}.word-builder{flex-direction:column}.drop-zone,.fixed-piece{width:100%}.choice-btn{flex:1}.formula{font-size:1.7rem}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+@media print{body{background:#fff}.app-header,.no-print,.app-footer,#screen-intro,#screen-practice{display:none!important}main{max-width:none;padding:0}.screen{display:none!important}#screen-export{display:block!important}.card{border:0;padding:0}.export-item{break-inside:avoid}.complete-banner{border:1px solid #999}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to practice</a>
+<header class="app-header no-print">
+  <div class="brand"><div class="mark" aria-hidden="true">CN</div><div><h1>Covalent Compound Naming Practice</h1></div></div>
+  <div class="header-actions" id="headerActions" hidden>
+    <button class="header-btn" id="btnPeriodic" type="button">Periodic table</button>
+    <button class="header-btn" id="btnHome" type="button">Home</button>
+  </div>
+</header>
+<main id="main">
+<section class="screen active" id="screen-intro" aria-labelledby="intro-title">
+  <div class="card hero">
+    <h2 id="intro-title">Build names from molecular formulas.</h2>
+    <p class="lede">Use subscripts to choose numerical prefixes, finish the second element correctly, and apply the naming system with less support as you go.</p>
+    <div class="intro-path" aria-label="Practice sequence">
+      <div class="intro-step"><div class="intro-step-num" aria-hidden="true">1</div><strong>First element = 1</strong><span>Decide when the first word does not use mono-.</span></div>
+      <div class="intro-step"><div class="intro-step-num" aria-hidden="true">2</div><strong>Both prefixes</strong><span>Translate both subscripts into the name.</span></div>
+      <div class="intro-step"><div class="intro-step-num" aria-hidden="true">3</div><strong>Spelling conventions</strong><span>Handle common prefix + oxide changes.</span></div>
+      <div class="intro-step"><div class="intro-step-num" aria-hidden="true">4</div><strong>Mixed challenge</strong><span>Apply the rules without a category cue.</span></div>
+    </div>
+    <p class="intro-note"><strong>9 core problems.</strong> The first 6 provide coached practice with fading support. The last 3 are mixed and independent, and one reverses the direction so you interpret a name and write its formula. A misconception may trigger a short targeted quick check.</p>
+    <div class="btn-row"><button class="btn btn-primary" id="btnStart" type="button">Start naming →</button><button class="btn btn-ghost" id="btnRestart" type="button" hidden>Start a new set</button></div>
+    <details class="info"><summary>Standard &amp; Learning Objective</summary><div class="details-body">
+      <p><strong>Arizona Science Standard — HS.P1U1.2</strong><br>Develop and use models for the transfer or sharing of electrons to predict the formation of ions, molecules, and compounds in both natural and synthetic processes.</p>
+      <p><strong>Learning Objective</strong><br>Apply binary covalent nomenclature rules to name molecular compounds from formulas and interpret numerical prefixes in a systematic name to write a molecular formula.</p>
+      <p>This tool provides targeted nomenclature practice that supports communication about molecular compounds; it does not by itself address every component of HS.P1U1.2.</p>
+    </div></details>
+    <details class="info"><summary>About this Tool</summary><div class="details-body">
+      <p>You’ll complete 6 coached problems followed by 3 mixed independent problems. Explicit atom-count support is removed during supported practice so you must read the formula yourself.</p>
+      <p>Prefix and periodic-table references remain available. A Hint appears after corrective feedback, and an independent misconception may add a short targeted quick check.</p>
+    </div></details>
+  </div>
+</section>
+
+<section class="screen" id="screen-practice" aria-labelledby="problemTitle">
+  <div class="progress-row"><div class="problem-count" id="problemCount">Problem 1 of 9</div><div><span class="section-badge section-one" id="sectionBadge">First element = 1</span> <span class="support-badge" id="supportBadge">Guided</span></div></div>
+  <div class="card practice-card">
+    <div class="problem-head">
+      <div><p class="eyebrow" id="sectionKicker">First Element = 1</p><h2 id="problemTitle" tabindex="-1">Build the compound name</h2><p id="problemPrompt"></p></div>
+      <div class="formula-card" id="promptCard" aria-label="Compound formula"><div class="formula-label" id="formulaLabel">Formula</div><div class="formula" id="formulaDisplay"></div></div>
+    </div>
+    <div id="workspaceArea"></div>
+    <div class="feedback" id="feedback" role="status" aria-live="polite"></div>
+    <div class="hint-box" id="hintBox"><p id="hintText"></p></div>
+    <div class="controls" id="controls"></div>
+  </div>
+</section>
+
+<section class="screen" id="screen-export" aria-labelledby="exportTitle">
+  <div class="card">
+    <div class="complete-banner"><h2 id="exportTitle" tabindex="-1">Covalent naming practice complete</h2><p>You completed the covalent naming practice.</p></div>
+    <div class="export-grid" id="exportGrid"></div>
+    <div class="btn-row no-print"><button class="btn btn-primary" id="btnDownload" type="button">Download report (HTML)</button><button class="btn btn-ghost" id="btnPrint" type="button">Print / Save as PDF</button><button class="btn btn-soft" id="btnNewSet" type="button">Practice a new set</button></div>
+  </div>
+</section>
+</main>
+
+<div class="modal-overlay no-print" id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle">
+  <div class="modal"><h3 id="exportModalTitle">Name your report</h3><p style="color:var(--ink-soft)">This name is used for the downloaded HTML file.</p><label class="visually-hidden" for="exportName">File name</label><input id="exportName" type="text" value="covalent-naming-practice-report" autocomplete="off"><div class="modal-actions"><button class="btn btn-ghost" id="btnCancelExport" type="button">Cancel</button><button class="btn btn-primary" id="btnConfirmExport" type="button">Download</button></div></div>
+</div>
+<div class="modal-overlay no-print" id="periodicModal" role="dialog" aria-modal="true" aria-labelledby="periodicTitle">
+  <div class="modal wide"><h3 id="periodicTitle">Periodic table reference</h3><p style="color:var(--ink-soft);margin:6px 0 0">Use this if you need to check an element symbol or name.</p><div class="periodic-scroll"><div class="periodic-grid" id="periodicGrid" aria-label="Periodic table of the elements"></div></div><div class="modal-actions"><button class="btn btn-primary" id="btnClosePeriodic" type="button">Close</button></div></div>
+</div>
+<div class="visually-hidden" id="liveRegion" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+const STORAGE_KEY='covalentNamingPractice_v2';
+const PREFIX={1:'mono',2:'di',3:'tri',4:'tetra',5:'penta',6:'hexa',7:'hepta',8:'octa',9:'nona',10:'deca'};
+const PREFIX_LABEL={0:'no prefix',1:'mono-',2:'di-',3:'tri-',4:'tetra-',5:'penta-',6:'hexa-',7:'hepta-',8:'octa-',9:'nona-',10:'deca-'};
+const prefixPairs=Object.keys(PREFIX).map(Number).map(n=>[n,PREFIX[n]]);
+
+const onePrefixBank=[
+ {formula:'CO2',first:'carbon',firstCount:1,second:'oxygen',secondCount:2,secondIde:'oxide',answer:'carbon dioxide'},
+ {formula:'SO2',first:'sulfur',firstCount:1,second:'oxygen',secondCount:2,secondIde:'oxide',answer:'sulfur dioxide'},
+ {formula:'SO3',first:'sulfur',firstCount:1,second:'oxygen',secondCount:3,secondIde:'oxide',answer:'sulfur trioxide'},
+ {formula:'PCl3',first:'phosphorus',firstCount:1,second:'chlorine',secondCount:3,secondIde:'chloride',answer:'phosphorus trichloride'},
+ {formula:'PCl5',first:'phosphorus',firstCount:1,second:'chlorine',secondCount:5,secondIde:'chloride',answer:'phosphorus pentachloride'},
+ {formula:'SF6',first:'sulfur',firstCount:1,second:'fluorine',secondCount:6,secondIde:'fluoride',answer:'sulfur hexafluoride'},
+ {formula:'NF3',first:'nitrogen',firstCount:1,second:'fluorine',secondCount:3,secondIde:'fluoride',answer:'nitrogen trifluoride'},
+ {formula:'SiCl4',first:'silicon',firstCount:1,second:'chlorine',secondCount:4,secondIde:'chloride',answer:'silicon tetrachloride'},
+ {formula:'CF4',first:'carbon',firstCount:1,second:'fluorine',secondCount:4,secondIde:'fluoride',answer:'carbon tetrafluoride'},
+ {formula:'SCl2',first:'sulfur',firstCount:1,second:'chlorine',secondCount:2,secondIde:'chloride',answer:'sulfur dichloride'},
+ {formula:'BrF5',first:'bromine',firstCount:1,second:'fluorine',secondCount:5,secondIde:'fluoride',answer:'bromine pentafluoride'},
+ {formula:'IF7',first:'iodine',firstCount:1,second:'fluorine',secondCount:7,secondIde:'fluoride',answer:'iodine heptafluoride'},
+ {formula:'BF3',first:'boron',firstCount:1,second:'fluorine',secondCount:3,secondIde:'fluoride',answer:'boron trifluoride'},
+ {formula:'ICl3',first:'iodine',firstCount:1,second:'chlorine',secondCount:3,secondIde:'chloride',answer:'iodine trichloride'}
+];
+const bothPrefixBank=[
+ {formula:'N2F4',first:'nitrogen',firstCount:2,second:'fluorine',secondCount:4,secondIde:'fluoride',answer:'dinitrogen tetrafluoride'},
+ {formula:'S2Cl2',first:'sulfur',firstCount:2,second:'chlorine',secondCount:2,secondIde:'chloride',answer:'disulfur dichloride'},
+ {formula:'P2Cl4',first:'phosphorus',firstCount:2,second:'chlorine',secondCount:4,secondIde:'chloride',answer:'diphosphorus tetrachloride'},
+ {formula:'N2S3',first:'nitrogen',firstCount:2,second:'sulfur',secondCount:3,secondIde:'sulfide',answer:'dinitrogen trisulfide'},
+ {formula:'P4S3',first:'phosphorus',firstCount:4,second:'sulfur',secondCount:3,secondIde:'sulfide',answer:'tetraphosphorus trisulfide'},
+ {formula:'P4S10',first:'phosphorus',firstCount:4,second:'sulfur',secondCount:10,secondIde:'sulfide',answer:'tetraphosphorus decasulfide'},
+ {formula:'S2F10',first:'sulfur',firstCount:2,second:'fluorine',secondCount:10,secondIde:'fluoride',answer:'disulfur decafluoride'},
+ {formula:'N2F2',first:'nitrogen',firstCount:2,second:'fluorine',secondCount:2,secondIde:'fluoride',answer:'dinitrogen difluoride'},
+ {formula:'P2F4',first:'phosphorus',firstCount:2,second:'fluorine',secondCount:4,secondIde:'fluoride',answer:'diphosphorus tetrafluoride'},
+ {formula:'N4S4',first:'nitrogen',firstCount:4,second:'sulfur',secondCount:4,secondIde:'sulfide',answer:'tetranitrogen tetrasulfide'},
+ {formula:'B2Cl4',first:'boron',firstCount:2,second:'chlorine',secondCount:4,secondIde:'chloride',answer:'diboron tetrachloride'},
+ {formula:'Cl2O3',first:'chlorine',firstCount:2,second:'oxygen',secondCount:3,secondIde:'oxide',answer:'dichlorine trioxide'}
+];
+const polishBank=[
+ {formula:'CO',first:'carbon',firstCount:1,second:'oxygen',secondCount:1,secondIde:'oxide',rawSecond:'monooxide',finalSecond:'monoxide',answer:'carbon monoxide'},
+ {formula:'NO',first:'nitrogen',firstCount:1,second:'oxygen',secondCount:1,secondIde:'oxide',rawSecond:'monooxide',finalSecond:'monoxide',answer:'nitrogen monoxide'},
+ {formula:'N2O',first:'nitrogen',firstCount:2,second:'oxygen',secondCount:1,secondIde:'oxide',rawSecond:'monooxide',finalSecond:'monoxide',answer:'dinitrogen monoxide'},
+ {formula:'N2O4',first:'nitrogen',firstCount:2,second:'oxygen',secondCount:4,secondIde:'oxide',rawSecond:'tetraoxide',finalSecond:'tetroxide',answer:'dinitrogen tetroxide'},
+ {formula:'N2O5',first:'nitrogen',firstCount:2,second:'oxygen',secondCount:5,secondIde:'oxide',rawSecond:'pentaoxide',finalSecond:'pentoxide',answer:'dinitrogen pentoxide'},
+ {formula:'P2O5',first:'phosphorus',firstCount:2,second:'oxygen',secondCount:5,secondIde:'oxide',rawSecond:'pentaoxide',finalSecond:'pentoxide',answer:'diphosphorus pentoxide'},
+ {formula:'Cl2O7',first:'chlorine',firstCount:2,second:'oxygen',secondCount:7,secondIde:'oxide',rawSecond:'heptaoxide',finalSecond:'heptoxide',answer:'dichlorine heptoxide'},
+ {formula:'I2O5',first:'iodine',firstCount:2,second:'oxygen',secondCount:5,secondIde:'oxide',rawSecond:'pentaoxide',finalSecond:'pentoxide',answer:'diiodine pentoxide'},
+ {formula:'Br2O5',first:'bromine',firstCount:2,second:'oxygen',secondCount:5,secondIde:'oxide',rawSecond:'pentaoxide',finalSecond:'pentoxide',answer:'dibromine pentoxide'},
+ {formula:'Cl2O',first:'chlorine',firstCount:2,second:'oxygen',secondCount:1,secondIde:'oxide',rawSecond:'monooxide',finalSecond:'monoxide',answer:'dichlorine monoxide'}
+];
+
+
+
+let session=null,metrics=null,currentScreen='screen-intro',selectedPrefix=null,lastFocus=null;
+function shuffle(a){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function choose(bank,used=[],filter=null){const eligible=bank.filter(x=>!used.includes(x.formula)&&(!filter||filter(x)));const fallback=bank.filter(x=>!used.includes(x.formula));return shuffle(eligible.length?eligible:fallback)[0]}
+function choicesWithCorrect(correct,pool,count){const others=shuffle(pool.filter(n=>n!==correct)).slice(0,Math.max(0,count-1));return shuffle([correct,...others])}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]))}
+function escapeAttr(s){return escapeHTML(s)}
+function formulaHTML(s){return String(s).replace(/(\d+)/g,'<sub>$1</sub>')}
+function normalizeName(s){return String(s||'').toLowerCase().replace(/[^a-z]/g,'')}
+function normalizeFormula(s){const subs={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9'};return String(s||'').replace(/[₀-₉]/g,c=>subs[c]).replace(/\s+/g,'').toLowerCase()}
+function expectedFirstPrefix(item){return item.firstCount===1?0:item.firstCount}
+function expectedSecondPrefix(item){return item.secondCount}
+function firstWord(item){return (item.firstCount===1?'':PREFIX[item.firstCount])+item.first}
+function rawSecondWord(item){return PREFIX[item.secondCount]+item.secondIde}
+function finalSecondWord(item){return item.finalSecond||rawSecondWord(item)}
+function outputFor(item){return item.reverse?item.formula:item.answer}
+function outputHTML(item){return item.reverse?formulaHTML(item.formula):escapeHTML(item.answer)}
+function promptText(item){return item.reverse?item.answer:item.formula}
+function directionLabel(item){return item.reverse?'Name → formula':'Formula → name'}
+function symbolFromFormula(formula,index){const m=[...formula.matchAll(/[A-Z][a-z]?/g)].map(x=>x[0]);return m[index]||''}
+function parseBinaryFormula(input){const s=String(input||'').replace(/\s+/g,'').replace(/[₀-₉]/g,c=>({'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9'}[c]));const m=s.match(/^([A-Za-z][a-z]?)(\d*)([A-Za-z][a-z]?)(\d*)$/);if(!m)return null;return{first:m[1].toLowerCase(),firstCount:m[2]?Number(m[2]):1,second:m[3].toLowerCase(),secondCount:m[4]?Number(m[4]):1}}
+function sectionBank(section){return section==='one'?onePrefixBank:section==='both'?bothPrefixBank:polishBank}
+function makeSet(){
+ const items=[],u1=[],u2=[],u3=[];
+ let x=choose(onePrefixBank,u1,i=>[2,3,4,5].includes(i.secondCount));u1.push(x.formula);items.push({...x,id:'core-one-guided-'+x.formula,section:'one',support:0,phase:'coached',core:true});
+ x=choose(onePrefixBank,u1,i=>i.secondCount>=4);u1.push(x.formula);items.push({...x,id:'core-one-supported-'+x.formula,section:'one',support:1,phase:'coached',core:true});
+ x=choose(bothPrefixBank,u2,i=>i.firstCount<=4&&i.secondCount<=4);u2.push(x.formula);items.push({...x,id:'core-both-guided-'+x.formula,section:'both',support:0,phase:'coached',core:true});
+ x=choose(bothPrefixBank,u2,i=>i.secondCount>=3);u2.push(x.formula);items.push({...x,id:'core-both-supported-'+x.formula,section:'both',support:1,phase:'coached',core:true});
+ x=choose(polishBank,u3,i=>i.secondCount===4||i.secondCount===5);u3.push(x.formula);items.push({...x,id:'core-polish-guided-'+x.formula,section:'polish',support:0,phase:'coached',core:true});
+ x=choose(polishBank,u3,i=>i.secondCount===1||i.secondCount===7);u3.push(x.formula);items.push({...x,id:'core-polish-supported-'+x.formula,section:'polish',support:1,phase:'coached',core:true});
+ const mixed=[];
+ x=choose(onePrefixBank,u1);u1.push(x.formula);mixed.push({...x,id:'core-mixed-one-'+x.formula,section:'one',support:2,phase:'mixed',core:true,mixed:true});
+ x=choose(bothPrefixBank,u2);u2.push(x.formula);mixed.push({...x,id:'core-mixed-both-'+x.formula,section:'both',support:2,phase:'mixed',core:true,mixed:true});
+ x=choose(polishBank,u3);u3.push(x.formula);mixed.push({...x,id:'core-mixed-polish-'+x.formula,section:'polish',support:2,phase:'mixed',core:true,mixed:true});
+ const reverseSection=Math.random()<.5?'one':'both';mixed.find(i=>i.section===reverseSection).reverse=true;
+ return items.concat(shuffle(mixed));
+}
+function newMetric(item){return{id:item.id,formula:item.formula,section:item.section,support:item.support,phase:item.phase,repair:!!item.repair,reverse:!!item.reverse,checks:0,incorrectChecks:0,stageChecks:0,hints:0,dragPlacements:0,tileClicks:0,completed:false,firstFinalCheckCorrect:null,correctiveFeedback:false,repairScheduled:false,errorTypes:{}}}
+function newMetrics(items){return{version:2,startedAt:new Date().toISOString(),buttonClicks:{},problems:items.map(newMetric)}}
+function metric(){return metrics.problems[session.index]}
+function trackButton(id){if(!metrics)return;metrics.buttonClicks[id]=(metrics.buttonClicks[id]||0)+1;save()}
+function noteError(type){const m=metric();m.errorTypes[type]=(m.errorTypes[type]||0)+1;m.correctiveFeedback=true}
+function recordFinalIncorrect(errors){const m=metric();m.incorrectChecks++;m.correctiveFeedback=true;if(m.firstFinalCheckCorrect===null)m.firstFinalCheckCorrect=false;errors.forEach(noteError)}
+function recordStageIncorrect(errors){const m=metric();m.incorrectChecks++;m.correctiveFeedback=true;errors.forEach(noteError)}
+function corePosition(){let n=0;for(let i=0;i<=session.index;i++)if(session.items[i].core)n++;return n}
+function sectionMeta(item){if(item.repair)return['Quick check','section-mixed','Targeted Retry'];if(item.mixed)return['Mixed covalent naming','section-mixed','Mixed Covalent Naming'];if(item.section==='one')return['First element = 1','section-one','First Element = 1'];if(item.section==='both')return['Both prefixes','section-both','Both Prefixes'];return['Spelling conventions','section-polish','Spelling Conventions']}
+function supportText(item){if(item.repair)return'Quick Check';if(item.mixed)return'Independent';return item.support===0?'Guided':'Supported'}
+function setupHeader(item){
+ document.getElementById('problemCount').textContent=item.repair?'Quick check':'Problem '+corePosition()+' of 9';
+ const [label,cls,kicker]=sectionMeta(item),sb=document.getElementById('sectionBadge');sb.textContent=label;sb.className='section-badge '+cls;
+ document.getElementById('supportBadge').textContent=supportText(item);document.getElementById('sectionKicker').textContent=kicker;
+ const display=document.getElementById('formulaDisplay'),labelEl=document.getElementById('formulaLabel'),card=document.getElementById('promptCard');
+ if(item.reverse){labelEl.textContent='Compound name';display.className='formula name-prompt';display.textContent=item.answer;card.setAttribute('aria-label','Compound name: '+item.answer)}
+ else{labelEl.textContent='Formula';display.className='formula';display.innerHTML=formulaHTML(item.formula);card.setAttribute('aria-label','Compound formula: '+item.formula)}
+}
+function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.id===id));currentScreen=id;document.getElementById('headerActions').hidden=(id==='screen-intro');if(id==='screen-practice')document.getElementById('problemTitle').focus({preventScroll:true});if(id==='screen-export')document.getElementById('exportTitle').focus({preventScroll:true});save()}
+function startNew(){const items=makeSet();session={items,index:0,results:Array(items.length).fill(null),workspaces:Array.from({length:items.length},()=>({})),repairCount:0};metrics=newMetrics(items);renderProblem();showScreen('screen-practice');updateStart();save()}
+function updateStart(){const b=document.getElementById('btnStart'),r=document.getElementById('btnRestart');if(session){b.textContent='Resume practice →';r.hidden=false}else{b.textContent='Start naming →';r.hidden=true}}
+function resetFeedback(){const fb=document.getElementById('feedback');fb.className='feedback';fb.innerHTML='';document.getElementById('hintBox').className='hint-box';document.getElementById('hintText').innerHTML=''}
+function setWorkspace(html){document.getElementById('workspaceArea').innerHTML='<div class="workspace">'+html+'</div>'}
+function setControls(html){document.getElementById('controls').innerHTML=html}
+function prefixTileHTML(counts,selected){return '<div class="tile-bank">'+counts.map(n=>'<button type="button" class="prefix-tile '+(n===0?'no-prefix ':'')+'" draggable="true" data-prefix="'+n+'" aria-pressed="'+(selected===n?'true':'false')+'">'+escapeHTML(PREFIX_LABEL[n])+'</button>').join('')+'</div>'}
+function prefixReference(){return '<details class="prefix-ref"><summary>Prefix reference 1–10</summary><div class="prefix-grid">'+prefixPairs.map(([n,p])=>'<div class="prefix-ref-item"><strong>'+n+'</strong><span>'+p+'-</span></div>').join('')+'</div></details>'}
+function elementCardHTML(item,index){const count=index===0?item.firstCount:item.secondCount,name=index===0?item.first:item.second;return '<div class="element-read single"><div class="element-card"><span class="symbol">'+escapeHTML(symbolFromFormula(item.formula,index))+'</span><span class="count">'+count+' atom'+(count===1?'':'s')+'</span><span class="name">'+escapeHTML(name)+'</span></div></div>'}
+function elementCards(item){return '<div class="element-read"><div class="element-card"><span class="symbol">'+escapeHTML(symbolFromFormula(item.formula,0))+'</span><span class="count">'+item.firstCount+' atom'+(item.firstCount===1?'':'s')+'</span><span class="name">'+escapeHTML(item.first)+'</span></div><div class="element-card"><span class="symbol">'+escapeHTML(symbolFromFormula(item.formula,1))+'</span><span class="count">'+item.secondCount+' atom'+(item.secondCount===1?'':'s')+'</span><span class="name">'+escapeHTML(item.second)+'</span></div></div>'}
+function selectedPrefixLabel(n){return n===undefined||n===null?'Prefix slot':PREFIX_LABEL[n]}
+function builderPreview(item,w,polished=false){
+ const a=w.firstPrefix===undefined?'<span class="placeholder">___</span>':escapeHTML((w.firstPrefix===0?'':PREFIX[w.firstPrefix])+item.first);
+ let second;
+ if(w.secondPrefix===undefined)second='<span class="placeholder">___</span>';
+ else if(w.ending!=='ide')second=escapeHTML(PREFIX[w.secondPrefix]+item.second);
+ else if(polished&&w.polishChoice)second=escapeHTML(w.polishChoice);
+ else second=escapeHTML(PREFIX[w.secondPrefix]+item.secondIde);
+ return a+' '+second
+}
+function hintButtonIfNeeded(){return metric().correctiveFeedback?'<button type="button" class="btn btn-ghost" id="btnHint">Hint</button>':''}
+function clearBuilderFields(w){delete w.firstPrefix;delete w.secondPrefix;delete w.ending;delete w.partsConfirmed;delete w.polishChoice;delete w.firstConfirmed;delete w.secondPrefixConfirmed;delete w.secondEndingConfirmed}
+function renderProblem(){selectedPrefix=null;const item=session.items[session.index];setupHeader(item);resetFeedback();const w=session.workspaces[session.index]||{};if(item.support===2||item.repair)renderIndependent(item,w);else if(item.section==='one')renderOne(item,w);else if(item.section==='both')renderBoth(item,w);else renderPolish(item,w);save()}
+function renderOne(item,w){
+ const guided=item.support===0;
+ document.getElementById('problemTitle').textContent=guided?'Build the name one decision at a time':'Build the name with less support';
+ document.getElementById('problemPrompt').textContent=guided?'Use the atom counts, then decide what belongs in each word.':'Read the formula yourself. Choose the prefixes and second-element ending.';
+ const firstDone=!guided||w.firstConfirmed;
+ const firstCounts=guided?[0,1,2]:[0,1,2,3,4,5,6,7,8,9,10];
+ const secondCounts=guided?choicesWithCorrect(item.secondCount,[2,3,4,5,6,7],4):[1,2,3,4,5,6,7,8,9,10];
+ if(guided){
+  let left='<div class="panel"><h3>First word</h3>'+elementCardHTML(item,0)+'<div class="step-block"><p class="step-help">Choose what belongs before <strong>'+escapeHTML(item.first)+'</strong>.</p>'+prefixTileHTML(firstCounts,w.firstPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.firstPrefix!==undefined?'filled':'')+'" data-slot="first">'+selectedPrefixLabel(w.firstPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.first)+'</div></div>'+(w.firstPrefix!==undefined&&!w.firstConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckFirst" style="margin-top:11px">Check first word</button>':'')+(w.firstConfirmed?'<div class="reveal-note"><strong>First word complete:</strong> '+escapeHTML(firstWord(item))+'</div>':'')+'</div></div>';
+  let right='<div class="panel"><h3>Second word</h3>'+elementCardHTML(item,1)+(firstDone?'<p class="step-help">First determine the prefix from the second subscript.</p>'+(w.secondPrefixConfirmed?'<div class="reveal-note"><strong>Prefix complete:</strong> '+escapeHTML(PREFIX_LABEL[w.secondPrefix])+'</div>':prefixTileHTML(secondCounts,w.secondPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.secondPrefix!==undefined?'filled':'')+'" data-slot="second">'+selectedPrefixLabel(w.secondPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.second)+'</div></div>'+(w.secondPrefix!==undefined?'<button type="button" class="btn btn-soft" id="btnCheckSecondPrefix" style="margin-top:11px">Check prefix</button>':''))+(w.secondPrefixConfirmed?'<div class="step-block"><div class="step-title">Finish the second word</div><p class="step-help">Now choose how the second element name should end.</p><div class="choice-row"><button type="button" class="choice-btn '+(w.ending==='ide'?'selected':'')+'" data-ending="ide">change to -ide</button><button type="button" class="choice-btn '+(w.ending==='same'?'selected':'')+'" data-ending="same">keep the element name</button><button type="button" class="choice-btn '+(w.ending==='ate'?'selected':'')+'" data-ending="ate">change to -ate</button></div>'+(w.ending?'<button type="button" class="btn btn-soft" id="btnCheckSecondEnding" style="margin-top:11px">Check second word</button>':'')+'</div>':''):'<p class="step-help">Complete the first word to unlock this step.</p>')+'</div>';
+  const preview='<div class="preview workspace-full"><div class="preview-label">Name you are building</div><div class="preview-name">'+builderPreview(item,w)+'</div></div>';
+  setWorkspace(left+right+preview);setControls(hintButtonIfNeeded());wirePrefixBuilder(item,'one');wireCommonControls(item,'one');
+  const cf=document.getElementById('btnCheckFirst');if(cf)cf.addEventListener('click',()=>checkFirstStage(item,'one'));
+  const csp=document.getElementById('btnCheckSecondPrefix');if(csp)csp.addEventListener('click',()=>checkSecondPrefixStage(item));
+  const cse=document.getElementById('btnCheckSecondEnding');if(cse)cse.addEventListener('click',()=>checkSecondEndingStage(item));
+  return
+ }
+ let left='<div class="panel"><h3>First word</h3><p class="sub">Read the formula yourself. Choose what belongs before <strong>'+escapeHTML(item.first)+'</strong>.</p>'+prefixTileHTML(firstCounts,w.firstPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.firstPrefix!==undefined?'filled':'')+'" data-slot="first">'+selectedPrefixLabel(w.firstPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.first)+'</div></div></div>';
+ let right='<div class="panel"><h3>Second word</h3><p class="step-help">First determine the prefix from the second subscript.</p>'+(w.secondPrefixConfirmed?'<div class="reveal-note"><strong>Prefix complete:</strong> '+escapeHTML(PREFIX_LABEL[w.secondPrefix])+'</div>':prefixTileHTML(secondCounts,w.secondPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.secondPrefix!==undefined?'filled':'')+'" data-slot="second">'+selectedPrefixLabel(w.secondPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.second)+'</div></div>'+(w.secondPrefix!==undefined?'<button type="button" class="btn btn-soft" id="btnCheckSecondPrefix" style="margin-top:11px">Check prefix</button>':''))+(w.secondPrefixConfirmed?'<div class="step-block"><div class="step-title">Finish the second word</div><p class="step-help">Now choose how the second element name should end.</p><div class="choice-row"><button type="button" class="choice-btn '+(w.ending==='ide'?'selected':'')+'" data-ending="ide">change to -ide</button><button type="button" class="choice-btn '+(w.ending==='same'?'selected':'')+'" data-ending="same">keep the element name</button><button type="button" class="choice-btn '+(w.ending==='ate'?'selected':'')+'" data-ending="ate">change to -ate</button></div>'+(w.ending&&!w.secondEndingConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckSecondEnding" style="margin-top:11px">Check second word</button>':'')+(w.secondEndingConfirmed?'<div class="reveal-note"><strong>Second word complete:</strong> '+escapeHTML(finalSecondWord(item))+'</div>':'')+'</div>':'')+prefixReference()+'</div>';
+ const preview='<div class="preview workspace-full"><div class="preview-label">Name you are building</div><div class="preview-name">'+builderPreview(item,w)+'</div></div>';
+ setWorkspace(left+right+preview);let controls='<button type="button" class="btn btn-soft" id="btnClear">Clear builder</button>';if(w.firstPrefix!==undefined&&w.secondEndingConfirmed)controls+='<button type="button" class="btn btn-primary" id="btnCheck">Check my name</button>';controls+=hintButtonIfNeeded();setControls(controls);wirePrefixBuilder(item,'one');wireCommonControls(item,'one');const csp=document.getElementById('btnCheckSecondPrefix');if(csp)csp.addEventListener('click',()=>checkSecondPrefixStage(item));const cse=document.getElementById('btnCheckSecondEnding');if(cse)cse.addEventListener('click',()=>checkSecondEndingStage(item))
+}
+function renderBoth(item,w){
+ const guided=item.support===0;
+ document.getElementById('problemTitle').textContent=guided?'Use both subscripts to build the name':'Build both words from the formula';
+ document.getElementById('problemPrompt').textContent=guided?'Use the displayed atom counts to connect each subscript to a prefix.':'Read both subscripts yourself and build the complete name.';
+ const firstDone=!guided||w.firstConfirmed;
+ const firstCounts=guided?choicesWithCorrect(item.firstCount,[2,3,4,5,6],4):[1,2,3,4,5,6,7,8,9,10];
+ const secondCounts=guided?choicesWithCorrect(item.secondCount,[2,3,4,5,6,7,10],4):[1,2,3,4,5,6,7,8,9,10];
+ if(guided){
+  let left='<div class="panel"><h3>First word</h3>'+elementCardHTML(item,0)+'<div class="step-block"><p class="step-help">Choose the prefix for the first element.</p>'+prefixTileHTML(firstCounts,w.firstPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.firstPrefix!==undefined?'filled':'')+'" data-slot="first">'+selectedPrefixLabel(w.firstPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.first)+'</div></div>'+(w.firstPrefix!==undefined&&!w.firstConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckFirst" style="margin-top:11px">Check first word</button>':'')+(w.firstConfirmed?'<div class="reveal-note"><strong>First word complete:</strong> '+escapeHTML(firstWord(item))+'</div>':'')+'</div></div>';
+  let right='<div class="panel"><h3>Second word</h3>'+elementCardHTML(item,1)+(firstDone?'<p class="step-help">First determine the prefix from the second subscript.</p>'+(w.secondPrefixConfirmed?'<div class="reveal-note"><strong>Prefix complete:</strong> '+escapeHTML(PREFIX_LABEL[w.secondPrefix])+'</div>':prefixTileHTML(secondCounts,w.secondPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.secondPrefix!==undefined?'filled':'')+'" data-slot="second">'+selectedPrefixLabel(w.secondPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.second)+'</div></div>'+(w.secondPrefix!==undefined?'<button type="button" class="btn btn-soft" id="btnCheckSecondPrefix" style="margin-top:11px">Check prefix</button>':''))+(w.secondPrefixConfirmed?'<div class="step-block"><div class="step-title">Finish the second word</div><p class="step-help">Now choose how the second element name should end.</p><div class="choice-row"><button type="button" class="choice-btn '+(w.ending==='ide'?'selected':'')+'" data-ending="ide">change to -ide</button><button type="button" class="choice-btn '+(w.ending==='same'?'selected':'')+'" data-ending="same">keep the element name</button><button type="button" class="choice-btn '+(w.ending==='ate'?'selected':'')+'" data-ending="ate">change to -ate</button></div>'+(w.ending?'<button type="button" class="btn btn-soft" id="btnCheckSecondEnding" style="margin-top:11px">Check second word</button>':'')+'</div>':''):'<p class="step-help">Complete the first word to unlock this step.</p>')+'</div>';
+  const preview='<div class="preview workspace-full"><div class="preview-label">Name you are building</div><div class="preview-name">'+builderPreview(item,w)+'</div></div>';
+  setWorkspace(left+right+preview);setControls(hintButtonIfNeeded());wirePrefixBuilder(item,'both');wireCommonControls(item,'both');
+  const cf=document.getElementById('btnCheckFirst');if(cf)cf.addEventListener('click',()=>checkFirstStage(item,'both'));
+  const csp=document.getElementById('btnCheckSecondPrefix');if(csp)csp.addEventListener('click',()=>checkSecondPrefixStage(item));
+  const cse=document.getElementById('btnCheckSecondEnding');if(cse)cse.addEventListener('click',()=>checkSecondEndingStage(item));
+  return
+ }
+ let left='<div class="panel"><h3>First word</h3><p class="sub">Read the first subscript yourself and choose the prefix for <strong>'+escapeHTML(item.first)+'</strong>.</p>'+prefixTileHTML(firstCounts,w.firstPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.firstPrefix!==undefined?'filled':'')+'" data-slot="first">'+selectedPrefixLabel(w.firstPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.first)+'</div></div></div>';
+ let right='<div class="panel"><h3>Second word</h3><p class="step-help">First determine the prefix from the second subscript.</p>'+(w.secondPrefixConfirmed?'<div class="reveal-note"><strong>Prefix complete:</strong> '+escapeHTML(PREFIX_LABEL[w.secondPrefix])+'</div>':prefixTileHTML(secondCounts,w.secondPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.secondPrefix!==undefined?'filled':'')+'" data-slot="second">'+selectedPrefixLabel(w.secondPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.second)+'</div></div>'+(w.secondPrefix!==undefined?'<button type="button" class="btn btn-soft" id="btnCheckSecondPrefix" style="margin-top:11px">Check prefix</button>':''))+(w.secondPrefixConfirmed?'<div class="step-block"><div class="step-title">Finish the second word</div><p class="step-help">Now choose how the second element name should end.</p><div class="choice-row"><button type="button" class="choice-btn '+(w.ending==='ide'?'selected':'')+'" data-ending="ide">change to -ide</button><button type="button" class="choice-btn '+(w.ending==='same'?'selected':'')+'" data-ending="same">keep the element name</button><button type="button" class="choice-btn '+(w.ending==='ate'?'selected':'')+'" data-ending="ate">change to -ate</button></div>'+(w.ending&&!w.secondEndingConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckSecondEnding" style="margin-top:11px">Check second word</button>':'')+(w.secondEndingConfirmed?'<div class="reveal-note"><strong>Second word complete:</strong> '+escapeHTML(finalSecondWord(item))+'</div>':'')+'</div>':'')+prefixReference()+'</div>';
+ const preview='<div class="preview workspace-full"><div class="preview-label">Name you are building</div><div class="preview-name">'+builderPreview(item,w)+'</div></div>';
+ setWorkspace(left+right+preview);let controls='<button type="button" class="btn btn-soft" id="btnClear">Clear builder</button>';if(w.firstPrefix!==undefined&&w.secondEndingConfirmed)controls+='<button type="button" class="btn btn-primary" id="btnCheck">Check my name</button>';controls+=hintButtonIfNeeded();setControls(controls);wirePrefixBuilder(item,'both');wireCommonControls(item,'both');const csp=document.getElementById('btnCheckSecondPrefix');if(csp)csp.addEventListener('click',()=>checkSecondPrefixStage(item));const cse=document.getElementById('btnCheckSecondEnding');if(cse)cse.addEventListener('click',()=>checkSecondEndingStage(item))
+}
+function renderPolish(item,w){
+ const guided=item.support===0;
+ document.getElementById('problemTitle').textContent=guided?'Build the parts, then polish the spelling':'Apply the spelling convention with less support';
+ document.getElementById('problemPrompt').textContent=guided?'Build each word in order, then choose the final prefix + oxide spelling.':'Read the formula yourself, build each word, and handle the prefix + oxide spelling change.';
+ const firstChoices=guided?choicesWithCorrect(expectedFirstPrefix(item),[0,1,2,3,4,5,6],5):[0,1,2,3,4,5,6,7,8,9,10];
+ const secondChoices=guided?choicesWithCorrect(item.secondCount,[1,2,3,4,5,6,7],5):[1,2,3,4,5,6,7,8,9,10];
+ const firstReady=guided?w.firstConfirmed:w.firstPrefix!==undefined;
+ let left='<div class="panel"><h3>First word</h3>'+(guided?elementCardHTML(item,0):'<p class="sub">Read the first subscript from the formula yourself.</p>')+'<div class="step-block"><p class="step-help">Choose the prefix for <strong>'+escapeHTML(item.first)+'</strong>.</p>'+prefixTileHTML(firstChoices,w.firstPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.firstPrefix!==undefined?'filled':'')+'" data-slot="first">'+selectedPrefixLabel(w.firstPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.first)+'</div></div>'+(guided&&w.firstPrefix!==undefined&&!w.firstConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckFirst" style="margin-top:11px">Check first word</button>':'')+(guided&&w.firstConfirmed?'<div class="reveal-note"><strong>First word complete:</strong> '+escapeHTML(firstWord(item))+'</div>':'')+'</div></div>';
+ let right='<div class="panel"><h3>Second word</h3>'+(guided?elementCardHTML(item,1):'<p class="sub">Read the second subscript from the formula yourself.</p>')+(firstReady?'<p class="step-help">First determine the prefix from the second subscript.</p>'+(w.secondPrefixConfirmed?'<div class="reveal-note"><strong>Prefix complete:</strong> '+escapeHTML(PREFIX_LABEL[w.secondPrefix])+'</div>':prefixTileHTML(secondChoices,w.secondPrefix)+'<div class="word-builder"><button type="button" class="drop-zone '+(w.secondPrefix!==undefined?'filled':'')+'" data-slot="second">'+selectedPrefixLabel(w.secondPrefix)+'</button><div class="fixed-piece">'+escapeHTML(item.second)+'</div></div>'+(w.secondPrefix!==undefined?'<button type="button" class="btn btn-soft" id="btnCheckSecondPrefix" style="margin-top:11px">Check prefix</button>':''))+(w.secondPrefixConfirmed?'<div class="step-block"><div class="step-title">Finish the second word</div><p class="step-help">Now choose how the second element name should end.</p><div class="choice-row"><button type="button" class="choice-btn '+(w.ending==='ide'?'selected':'')+'" data-ending="ide">change to -ide</button><button type="button" class="choice-btn '+(w.ending==='same'?'selected':'')+'" data-ending="same">keep the element name</button></div>'+(w.ending&&!w.secondEndingConfirmed?'<button type="button" class="btn btn-soft" id="btnCheckSecondEnding" style="margin-top:11px">Check second word</button>':'')+(w.secondEndingConfirmed?'<div class="reveal-note"><strong>Second word parts complete.</strong></div>':'')+'</div>':''):'<p class="step-help">'+(guided?'Complete the first word to unlock this step.':'Choose the first-word prefix to continue.')+'</p>')+(!guided?prefixReference():'')+'</div>';
+ let lower='';
+ if(firstReady&&w.secondEndingConfirmed){const opts=shuffle([item.finalSecond,item.rawSecond]);lower='<div class="word-polish workspace-full"><div class="mini-label">Final spelling</div><div class="word-equation">'+escapeHTML(PREFIX[item.secondCount])+' + '+escapeHTML(item.secondIde)+' → ?</div><p class="step-help">Which spelling belongs in the finished compound name?</p><div class="polish-options">'+opts.map(o=>'<button type="button" class="polish-btn '+(w.polishChoice===o?'selected':'')+'" data-polish="'+escapeAttr(o)+'">'+escapeHTML(o)+'</button>').join('')+'</div></div>'}
+ const preview='<div class="preview workspace-full"><div class="preview-label">Name you are building</div><div class="preview-name">'+builderPreview(item,w,!!w.polishChoice)+'</div></div>';
+ setWorkspace(left+right+lower+preview);let controls='';
+ if(!guided&&(w.firstPrefix!==undefined||w.secondPrefix!==undefined||w.ending||w.polishChoice))controls+='<button type="button" class="btn btn-soft" id="btnClear">Clear builder</button>';
+ if(guided&&w.polishChoice)controls+='<button type="button" class="btn btn-primary" id="btnCheckPolish">Check final spelling</button>';
+ else if(!guided&&firstReady&&w.secondEndingConfirmed&&w.polishChoice)controls+='<button type="button" class="btn btn-primary" id="btnCheck">Check my name</button>';
+ controls+=hintButtonIfNeeded();setControls(controls);
+ wirePrefixBuilder(item,'polish');wireCommonControls(item,'polish');
+ document.querySelectorAll('[data-polish]').forEach(b=>b.addEventListener('click',()=>{w.polishChoice=b.dataset.polish;renderProblem()}));
+ const cf=document.getElementById('btnCheckFirst');if(cf)cf.addEventListener('click',()=>checkFirstStage(item,'polish'));
+ const csp=document.getElementById('btnCheckSecondPrefix');if(csp)csp.addEventListener('click',()=>checkSecondPrefixStage(item));
+ const cse=document.getElementById('btnCheckSecondEnding');if(cse)cse.addEventListener('click',()=>checkSecondEndingStage(item));
+ const cpol=document.getElementById('btnCheckPolish');if(cpol)cpol.addEventListener('click',()=>checkPolishStage(item))
+}
+function renderIndependent(item,w){
+ document.getElementById('problemTitle').textContent=item.reverse?'Write the formula from the compound name':(item.repair?'Try the same idea on a fresh compound':'Name the compound independently');
+ document.getElementById('problemPrompt').textContent=item.reverse?'Use the prefixes in the name to determine the number of atoms of each element.':(item.repair?'Apply the corrected naming idea without category cues.':'Apply the covalent naming rules without a category cue.');
+ if(item.reverse){
+  setWorkspace('<div class="panel answer-wrap"><label for="typedAnswer">Write the molecular formula</label><input class="answer-input" id="typedAnswer" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" value="'+escapeAttr(w.typed||'')+'"><div class="input-help">Use element symbols and regular numbers for subscripts. A missing subscript means 1.</div>'+prefixReference()+'</div><div class="panel"><h3>References are allowed</h3><p class="sub">Use the prefix reference or periodic table if needed. The task is translating the naming system correctly.</p></div>')
+ }else{
+  setWorkspace('<div class="panel answer-wrap"><label for="typedAnswer">Name '+formulaHTML(item.formula)+'</label><input class="answer-input" id="typedAnswer" type="text" autocomplete="off" value="'+escapeAttr(w.typed||'')+'"><div class="input-help">Type the complete covalent compound name.</div>'+prefixReference()+'</div><div class="panel"><h3>References are allowed</h3><p class="sub">Use the prefix reference or periodic table if needed. You still have to decide which rules the formula requires.</p><p style="margin:0;color:var(--ink-soft)">Capitalization and spacing are not scored.</p></div>')
+ }
+ setControls('<button type="button" class="btn btn-primary" id="btnCheck" '+((w.typed||'').trim()?'':'disabled')+'>'+(item.reverse?'Check my formula':'Check my name')+'</button>'+hintButtonIfNeeded());
+ const input=document.getElementById('typedAnswer');input.addEventListener('input',()=>{w.typed=input.value;const b=document.getElementById('btnCheck');if(b)b.disabled=!input.value.trim();save()});input.addEventListener('keydown',e=>{if(e.key==='Enter'&&input.value.trim()){e.preventDefault();document.getElementById('btnCheck')?.click()}});wireCommonControls(item,item.section)
+}
+function wirePrefixBuilder(item,type){
+ document.querySelectorAll('.prefix-tile').forEach(btn=>{btn.addEventListener('click',()=>{metric().tileClicks++;selectedPrefix=Number(btn.dataset.prefix);document.querySelectorAll('.prefix-tile').forEach(x=>x.setAttribute('aria-pressed','false'));btn.setAttribute('aria-pressed','true');document.getElementById('liveRegion').textContent=btn.textContent+' selected. Choose a prefix slot.';save()});btn.addEventListener('dragstart',e=>{selectedPrefix=Number(btn.dataset.prefix);e.dataTransfer.setData('text/plain',String(selectedPrefix));e.dataTransfer.effectAllowed='copy'})});
+ document.querySelectorAll('.drop-zone[data-slot]').forEach(z=>{z.addEventListener('click',()=>placePrefix(z.dataset.slot,item,type,false));z.addEventListener('dragover',e=>{e.preventDefault();e.dataTransfer.dropEffect='copy'});z.addEventListener('drop',e=>{e.preventDefault();const n=Number(e.dataTransfer.getData('text/plain'));if(Number.isFinite(n))selectedPrefix=n;placePrefix(z.dataset.slot,item,type,true)})});
+ document.querySelectorAll('[data-ending]').forEach(b=>b.addEventListener('click',()=>{const w=session.workspaces[session.index];w.ending=b.dataset.ending;if(type==='polish'){w.partsConfirmed=false;w.polishChoice=null}if((type==='one'||type==='both'||type==='polish')&&w.secondEndingConfirmed)w.secondEndingConfirmed=false;renderProblem()}))
+}
+function placePrefix(slot,item,type,dragged){if(selectedPrefix===null)return;const w=session.workspaces[session.index];if(slot==='first'){w.firstPrefix=selectedPrefix;if(w.firstConfirmed)w.firstConfirmed=false}if(slot==='second'){w.secondPrefix=selectedPrefix;if(item.support<2&&(type==='one'||type==='both'||type==='polish')){w.secondPrefixConfirmed=false;w.secondEndingConfirmed=false;delete w.ending;if(type==='polish')w.polishChoice=null;}}if(type==='polish'&&w.partsConfirmed){w.partsConfirmed=false;w.polishChoice=null}if(dragged)metric().dragPlacements++;else trackButton('place-prefix:'+slot);document.getElementById('liveRegion').textContent=PREFIX_LABEL[selectedPrefix]+' placed in '+slot+' prefix slot.';selectedPrefix=null;renderProblem()}
+function wireCommonControls(item,type){
+ const c=document.getElementById('btnCheck');if(c)c.addEventListener('click',()=>checkProblem(item,type));
+ const clear=document.getElementById('btnClear');if(clear)clear.addEventListener('click',()=>{clearBuilderFields(session.workspaces[session.index]);renderProblem()});
+ const hint=document.getElementById('btnHint');if(hint)hint.addEventListener('click',()=>{if(!metric().hints)metric().hints=1;const box=document.getElementById('hintBox');box.classList.toggle('show');document.getElementById('hintText').innerHTML=hintFor(item);save()})
+}
+function hintFor(item){
+ if(item.reverse)return 'Translate each numerical prefix into a subscript. If the first element has no prefix, its count is 1. Use the element symbols in the same order as the name.';
+ if(item.section==='one')return 'Look at the first element carefully. One atom of the first element does not use <strong>mono-</strong>. The second element still uses a prefix and an <strong>-ide</strong> ending.';
+ if(item.section==='both')return 'Match each subscript to its numerical prefix. The first element keeps its element name; the second element uses an <strong>-ide</strong> form.';
+ return 'Match the prefixes first. For some prefix + oxide combinations, the final vowel of the prefix is dropped in the finished word.'
+}
+function checkFirstStage(item,type){
+ const w=session.workspaces[session.index],m=metric();m.stageChecks++;
+ if(w.firstPrefix!==expectedFirstPrefix(item)){recordStageIncorrect(['first_prefix']);showIncorrect(item,['first_prefix']);renderProblemWithFeedback(item);return}
+ w.firstConfirmed=true;document.getElementById('liveRegion').textContent='First word correct. The second word is now available.';renderProblem()
+}
+function checkSecondPrefixStage(item){
+ const w=session.workspaces[session.index],m=metric();m.stageChecks++;
+ if(w.secondPrefix!==expectedSecondPrefix(item)){recordStageIncorrect(['second_prefix']);showIncorrect(item,['second_prefix']);renderProblemWithFeedback(item);return}
+ w.secondPrefixConfirmed=true;document.getElementById('liveRegion').textContent='Second prefix correct. Now choose the ending for the second word.';renderProblem()
+}
+function checkSecondEndingStage(item){
+ const w=session.workspaces[session.index],m=metric();m.stageChecks++;
+ if(w.ending!=='ide'){recordStageIncorrect(['ending']);showIncorrect(item,['ending']);renderProblemWithFeedback(item);return}
+ if(item.section==='polish'){w.secondEndingConfirmed=true;w.polishChoice=null;document.getElementById('liveRegion').textContent='Second word parts correct. Now choose the final spelling.';renderProblem();return}
+ if(item.support===0){document.getElementById('liveRegion').textContent='Second word correct. Compound name complete.';completeProblem(item);return}
+ w.secondEndingConfirmed=true;document.getElementById('liveRegion').textContent='Second word correct. Check the complete compound name.';renderProblem()
+}
+function checkPartsStage(item){
+ const w=session.workspaces[session.index],m=metric();m.stageChecks++;const errors=[];
+ if(w.firstPrefix!==expectedFirstPrefix(item))errors.push('first_prefix');if(w.secondPrefix!==expectedSecondPrefix(item))errors.push('second_prefix');if(w.ending!=='ide')errors.push('ending');
+ if(errors.length){recordStageIncorrect(errors);showIncorrect(item,errors);renderProblemWithFeedback(item);return}
+ w.partsConfirmed=true;document.getElementById('liveRegion').textContent='The naming parts are correct. Now choose the final spelling.';renderProblem()
+}
+function checkPolishStage(item){
+ const w=session.workspaces[session.index],m=metric();m.checks++;
+ if(w.polishChoice!==item.finalSecond){recordFinalIncorrect(['contraction']);showIncorrect(item,['contraction']);renderProblemWithFeedback(item);return}
+ if(m.firstFinalCheckCorrect===null)m.firstFinalCheckCorrect=true;completeProblem(item)
+}
+function checkProblem(item,type){
+ const w=session.workspaces[session.index],m=metric();m.checks++;let errors=[];
+ if(item.support===2||item.repair){
+  if(item.reverse){if(normalizeFormula(w.typed)!==normalizeFormula(item.formula))errors=formulaErrors(item,w.typed)}
+  else if(normalizeName(w.typed)!==normalizeName(item.answer))errors=typedErrors(item,w.typed)
+ }else{
+  if(w.firstPrefix!==expectedFirstPrefix(item))errors.push('first_prefix');if(w.secondPrefix!==expectedSecondPrefix(item))errors.push('second_prefix');if(w.ending!=='ide')errors.push('ending');
+  if(item.section==='polish'&&w.polishChoice!==item.finalSecond)errors.push('contraction')
+ }
+ if(errors.length){recordFinalIncorrect(errors);showIncorrect(item,errors);renderControlsAfterFeedback(item);save();return}
+ if(m.firstFinalCheckCorrect===null)m.firstFinalCheckCorrect=true;completeProblem(item)
+}
+function typedErrors(item,typed){
+ const n=normalizeName(typed),errors=[];
+ if(item.firstCount===1&&n.includes('mono'+normalizeName(item.first)))errors.push('first_mono');
+ if(item.firstCount>1&&!n.startsWith(normalizeName(PREFIX[item.firstCount]+item.first)))errors.push('first_prefix');
+ if(!n.includes(normalizeName(finalSecondWord(item)))){if(item.finalSecond&&n.includes(normalizeName(item.rawSecond)))errors.push('contraction');else if(n.includes(normalizeName(item.second)))errors.push('ending');else errors.push('second_prefix')}
+ if(/[ivx]+/i.test(String(typed).replace(/[a-z]/gi,'')))errors.push('roman');
+ if(!errors.length)errors.push('typed_name');return errors
+}
+function formulaErrors(item,typed){
+ const parsed=parseBinaryFormula(typed);if(!parsed)return['formula_format'];
+ const f=symbolFromFormula(item.formula,0).toLowerCase(),s=symbolFromFormula(item.formula,1).toLowerCase(),errors=[];
+ if(parsed.first!==f||parsed.second!==s)errors.push('formula_elements');
+ if(parsed.first===f&&parsed.firstCount!==item.firstCount)errors.push('formula_first_count');
+ if(parsed.second===s&&parsed.secondCount!==item.secondCount)errors.push('formula_second_count');
+ if(!errors.length)errors.push('formula_format');return errors
+}
+function showIncorrect(item,errors){
+ const fb=document.getElementById('feedback');fb.className='feedback bad show';let msg='';
+ if(errors.includes('formula_elements'))msg='<strong>Check the element symbols and order.</strong> The formula should use the two element symbols in the same order as the compound name.';
+ else if(errors.includes('formula_first_count'))msg='<strong>Recheck the first subscript.</strong> The prefix on the first element tells you how many atoms of that element belong in the formula.';
+ else if(errors.includes('formula_second_count'))msg='<strong>Recheck the second subscript.</strong> Use the numerical prefix on the second word to determine that atom count.';
+ else if(errors.includes('formula_format'))msg='<strong>Recheck the formula.</strong> Use the two element symbols and numbers for any subscripts greater than 1.';
+ else if(errors.includes('first_mono'))msg='<strong>Check the first word.</strong> When the first element has one atom, the covalent name does not begin with <strong>mono-</strong>.';
+ else if(errors.includes('first_prefix'))msg='<strong>Check the first prefix.</strong> Match it to the first element’s subscript. Remember that an implied subscript is 1.';
+ else if(errors.includes('second_prefix'))msg='<strong>Check the second prefix.</strong> It should match the number of atoms of the second element.';
+ else if(errors.includes('ending'))msg='<strong>Check the second element.</strong> In a binary covalent name, the second element uses an <strong>-ide</strong> form.';
+ else if(errors.includes('contraction'))msg='<strong>The naming parts are close; check the final spelling.</strong> This prefix + oxide combination uses the shortened form.';
+ else if(errors.includes('roman'))msg='<strong>Leave out the Roman numeral.</strong> Covalent names use numerical prefixes rather than ionic charge notation.';
+ else msg='<strong>Not quite yet.</strong> Recheck the subscripts, prefixes, and second-element ending.';
+ fb.innerHTML=msg
+}
+function renderProblemWithFeedback(item){const msg=document.getElementById('feedback').innerHTML;renderProblem();const fb=document.getElementById('feedback');fb.className='feedback bad show';fb.innerHTML=msg;renderControlsAfterFeedback(item)}
+function renderControlsAfterFeedback(item){
+ const w=session.workspaces[session.index],controls=document.getElementById('controls');let html='';
+ if(item.support===2||item.repair)html+='<button type="button" class="btn btn-primary" id="btnCheck">'+(item.reverse?'Check my formula':'Check my name')+'</button>';
+ else if(item.section==='polish'&&item.support===0&&w.partsConfirmed)html+='<button type="button" class="btn btn-primary" id="btnCheckPolish">Check final spelling</button>';
+ else html+='<button type="button" class="btn btn-soft" id="btnClear">Clear builder</button>';
+ html+='<button type="button" class="btn btn-ghost" id="btnHint">Hint</button>';controls.innerHTML=html;wireCommonControls(item,item.section);if(item.section==='polish'&&item.support===0&&w.partsConfirmed){const b=document.getElementById('btnCheckPolish');if(b)b.addEventListener('click',()=>checkPolishStage(item))}
+}
+function repairFor(source){
+ const used=session.items.map(i=>i.formula),bank=sectionBank(source.section),x=choose(bank,used);
+ if(!x)return null;return{...x,id:'repair-'+source.section+'-'+(source.reverse?'reverse-':'')+x.formula,section:source.section,support:2,phase:'repair',core:false,repair:true,reverse:!!source.reverse}
+}
+function completeProblem(item){
+ const m=metric();m.completed=true;if(m.firstFinalCheckCorrect===null)m.firstFinalCheckCorrect=true;
+ session.results[session.index]={formula:item.formula,name:item.answer,response:outputFor(item),section:item.section,support:item.support,reverse:!!item.reverse,repair:!!item.repair};
+ let scheduled=false;
+ if(item.core&&item.mixed&&m.correctiveFeedback&&!m.repairScheduled){const repair=repairFor(item);if(repair){m.repairScheduled=true;session.items.splice(session.index+1,0,repair);session.results.splice(session.index+1,0,null);session.workspaces.splice(session.index+1,0,{});metrics.problems.splice(session.index+1,0,newMetric(repair));session.repairCount=(session.repairCount||0)+1;scheduled=true}}
+ showCorrect(item,scheduled);save()
+}
+function showCorrect(item,scheduled){
+ const fb=document.getElementById('feedback');fb.className='feedback good show';fb.innerHTML='<strong>Correct.</strong><div class="success-name">'+outputHTML(item)+'</div>'+correctExplanation(item)+(scheduled?'<p><strong>One quick check is coming next</strong> so you can apply the corrected idea to a fresh example.</p>':'');
+ const controls=document.getElementById('controls'),isLast=session.index===session.items.length-1;controls.innerHTML='<button type="button" class="btn btn-primary" id="btnNext">'+(isLast?'Finish practice →':(scheduled?'Quick check →':'Next problem →'))+'</button>';document.getElementById('btnNext').addEventListener('click',()=>{if(isLast){renderExport();showScreen('screen-export')}else{session.index++;renderProblem();window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}})
+}
+function correctExplanation(item){
+ if(item.reverse)return '<p>The numerical prefixes in <strong>'+escapeHTML(item.answer)+'</strong> translate back into atom counts in '+formulaHTML(item.formula)+'. A count of 1 is written without a subscript.</p>';
+ if(item.section==='one')return '<p>The first element has one atom, so its name begins without <strong>mono-</strong>. The second subscript supplies the prefix for '+escapeHTML(item.secondIde)+'.</p>';
+ if(item.section==='both')return '<p>Both subscripts appear in the name as prefixes: <strong>'+escapeHTML(PREFIX[item.firstCount])+'-</strong> and <strong>'+escapeHTML(PREFIX[item.secondCount])+'-</strong>.</p>';
+ return '<p>The final second word is <strong>'+escapeHTML(item.finalSecond)+'</strong>, not '+escapeHTML(item.rawSecond)+'.</p>'
+}
+function mixedStatus(section){
+ const core=session.items.map((it,i)=>({it,m:metrics.problems[i]})).filter(x=>x.it.core&&x.it.mixed&&x.it.section===section)[0];if(!core)return'Completed';
+ const sourceIndex=session.items.indexOf(core.it);const repairIndex=session.items.findIndex((it,idx)=>idx>sourceIndex&&it.repair&&it.section===section&&!!it.reverse===!!core.it.reverse);const repair=repairIndex>=0?metrics.problems[repairIndex]:null;const dir=directionLabel(core.it);
+ if(core.m.firstFinalCheckCorrect===true)return'Correct on first mixed check · '+dir;
+ if(repair&&repair.firstFinalCheckCorrect===true)return'Needed feedback → successful quick check · '+dir;
+ return'Needed feedback → corrected · '+dir
+}
+function summaryData(){
+ const core=session.items.map((it,i)=>({it,m:metrics.problems[i]})).filter(x=>x.it.core),mixed=core.filter(x=>x.it.mixed),coached=core.filter(x=>x.it.phase==='coached');
+ return{independentFirst:mixed.filter(x=>x.m.firstFinalCheckCorrect===true).length,coachedNoFeedback:coached.filter(x=>!x.m.correctiveFeedback).length,hints:metrics.problems.filter(m=>(m.hints||0)>0).length,repairs:session.items.filter(i=>i.repair).length,bySection:{one:mixedStatus('one'),both:mixedStatus('both'),polish:mixedStatus('polish')}}
+}
+function resultMeta(item,m){if(item.core&&item.mixed)return m.firstFinalCheckCorrect===true?'Correct on first independent check':'Corrected after feedback';if(item.repair)return m.firstFinalCheckCorrect===true?'Quick check correct on first try':'Quick check corrected after feedback';return m.correctiveFeedback?'Completed after corrective feedback':'Completed without corrective feedback'}
+function renderExport(){
+ const s=summaryData();document.querySelector('.complete-banner p').textContent='You completed 9 core covalent naming problems'+(s.repairs?' plus '+s.repairs+' targeted quick check'+(s.repairs===1?'':'s'):'')+'.';
+ const statusRows=[['First-element mono rule',s.bySection.one],['Using both prefixes',s.bySection.both],['Prefix + oxide spelling',s.bySection.polish]];
+ document.getElementById('exportGrid').innerHTML='<div class="report-summary"><div class="summary-card"><span>Independent problems correct on first try</span><strong>'+s.independentFirst+' / 3</strong></div><div class="summary-card"><span>Coached problems without corrective feedback</span><strong>'+s.coachedNoFeedback+' / 6</strong></div><div class="summary-card"><span>Problems where a hint was used</span><strong>'+s.hints+'</strong></div><div class="summary-card"><span>Targeted quick checks</span><strong>'+s.repairs+'</strong></div></div><div class="skill-snapshot"><h3>Skill snapshot</h3>'+statusRows.map(r=>'<div class="skill-row"><strong>'+escapeHTML(r[0])+'</strong><span>'+escapeHTML(r[1])+'</span></div>').join('')+'</div><h3 class="report-heading">Completed problems</h3>'+session.results.map((r,i)=>{if(!r)return'';const it=session.items[i],m=metrics.problems[i],prompt=it.reverse?'<span class="prompt-text">'+escapeHTML(it.answer)+'</span>':formulaHTML(it.formula);return '<div class="export-item"><div class="f">'+prompt+'</div><div style="color:var(--ink-soft)">'+(it.repair?'Quick check':(it.mixed?'Mixed independent':escapeHTML(sectionMeta(it)[0])))+'<div class="result-meta">'+escapeHTML(directionLabel(it))+'</div></div><div><div class="answer">'+outputHTML(it)+'</div><div class="result-meta">'+escapeHTML(resultMeta(it,m))+(m.hints?' · Hint used':'')+'</div></div></div>'}).join('')
+}
+function buildReportHTML(){
+ const s=summaryData(),rows=session.results.map((r,i)=>{if(!r)return'';const it=session.items[i],m=metrics.problems[i],prompt=it.reverse?it.answer:it.formula;return '<tr><td>'+escapeHTML(prompt)+'</td><td>'+escapeHTML(directionLabel(it))+'</td><td>'+escapeHTML(outputFor(it))+'</td><td>'+escapeHTML(resultMeta(it,m))+'</td><td>'+(m.hints?'Hint used':'')+'</td></tr>'}).join('');
+ const skill='<ul><li>First-element mono rule: '+escapeHTML(s.bySection.one)+'</li><li>Using both prefixes: '+escapeHTML(s.bySection.both)+'</li><li>Prefix + oxide spelling: '+escapeHTML(s.bySection.polish)+'</li></ul>';
+ return '<!doctype html><html><head><meta charset="utf-8"><title>Covalent Naming Practice Report</title><style>body{font-family:Arial,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#222}h1,h2{color:#8C1D40}.summary{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.box{border:1px solid #ccc;padding:12px;border-radius:8px}.box strong{font-size:1.25rem;display:block}table{width:100%;border-collapse:collapse;margin-top:20px}th,td{border:1px solid #ccc;padding:9px;text-align:left}th{background:#f3eeee}.note{color:#555}@media(max-width:600px){.summary{grid-template-columns:1fr}}</style></head><body><h1>Covalent Compound Naming Practice</h1><p class="note">Completed '+new Date().toLocaleString()+'</p><div class="summary"><div class="box"><span>Independent problems correct on first try</span><strong>'+s.independentFirst+' / 3</strong></div><div class="box"><span>Coached without corrective feedback</span><strong>'+s.coachedNoFeedback+' / 6</strong></div><div class="box"><span>Problems where a hint was used</span><strong>'+s.hints+'</strong></div><div class="box"><span>Targeted quick checks</span><strong>'+s.repairs+'</strong></div></div><h2>Skill snapshot</h2>'+skill+'<h2>Completed problems</h2><table><thead><tr><th>Prompt</th><th>Direction</th><th>Correct response</th><th>Performance</th><th>Hint</th></tr></thead><tbody>'+rows+'</tbody></table></body></html>'
+}
+function downloadReport(){const raw=(document.getElementById('exportName').value||'covalent-naming-practice-report').trim().replace(/[^a-z0-9-_ ]/gi,'').replace(/\s+/g,'-')||'covalent-naming-practice-report';const blob=new Blob([buildReportHTML()],{type:'text/html'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=raw+'.html';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},0)}
+function save(){if(!session)return;try{localStorage.setItem(STORAGE_KEY,JSON.stringify({session,metrics,currentScreen}))}catch(e){}}
+function restore(){let s=null;try{s=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null')}catch(e){}if(!s||!s.session||!s.metrics||s.metrics.version!==2)return false;session=s.session;metrics=s.metrics;if(!session.workspaces)session.workspaces=Array.from({length:session.items.length},()=>({}));if(!session.results)session.results=Array(session.items.length).fill(null);if(s.currentScreen==='screen-export'&&session.results.filter(Boolean).length===session.items.length){renderExport();showScreen('screen-export')}else{renderProblem();showScreen('screen-practice')}updateStart();return true}
+function clearSaved(){try{localStorage.removeItem(STORAGE_KEY)}catch(e){}}
+
+const elements=[
+[1,'H','Hydrogen',1,1],[2,'He','Helium',1,18],[3,'Li','Lithium',2,1],[4,'Be','Beryllium',2,2],[5,'B','Boron',2,13],[6,'C','Carbon',2,14],[7,'N','Nitrogen',2,15],[8,'O','Oxygen',2,16],[9,'F','Fluorine',2,17],[10,'Ne','Neon',2,18],
+[11,'Na','Sodium',3,1],[12,'Mg','Magnesium',3,2],[13,'Al','Aluminum',3,13],[14,'Si','Silicon',3,14],[15,'P','Phosphorus',3,15],[16,'S','Sulfur',3,16],[17,'Cl','Chlorine',3,17],[18,'Ar','Argon',3,18],
+[19,'K','Potassium',4,1],[20,'Ca','Calcium',4,2],[21,'Sc','Scandium',4,3],[22,'Ti','Titanium',4,4],[23,'V','Vanadium',4,5],[24,'Cr','Chromium',4,6],[25,'Mn','Manganese',4,7],[26,'Fe','Iron',4,8],[27,'Co','Cobalt',4,9],[28,'Ni','Nickel',4,10],[29,'Cu','Copper',4,11],[30,'Zn','Zinc',4,12],[31,'Ga','Gallium',4,13],[32,'Ge','Germanium',4,14],[33,'As','Arsenic',4,15],[34,'Se','Selenium',4,16],[35,'Br','Bromine',4,17],[36,'Kr','Krypton',4,18],
+[37,'Rb','Rubidium',5,1],[38,'Sr','Strontium',5,2],[39,'Y','Yttrium',5,3],[40,'Zr','Zirconium',5,4],[41,'Nb','Niobium',5,5],[42,'Mo','Molybdenum',5,6],[43,'Tc','Technetium',5,7],[44,'Ru','Ruthenium',5,8],[45,'Rh','Rhodium',5,9],[46,'Pd','Palladium',5,10],[47,'Ag','Silver',5,11],[48,'Cd','Cadmium',5,12],[49,'In','Indium',5,13],[50,'Sn','Tin',5,14],[51,'Sb','Antimony',5,15],[52,'Te','Tellurium',5,16],[53,'I','Iodine',5,17],[54,'Xe','Xenon',5,18],
+[55,'Cs','Cesium',6,1],[56,'Ba','Barium',6,2],[72,'Hf','Hafnium',6,4],[73,'Ta','Tantalum',6,5],[74,'W','Tungsten',6,6],[75,'Re','Rhenium',6,7],[76,'Os','Osmium',6,8],[77,'Ir','Iridium',6,9],[78,'Pt','Platinum',6,10],[79,'Au','Gold',6,11],[80,'Hg','Mercury',6,12],[81,'Tl','Thallium',6,13],[82,'Pb','Lead',6,14],[83,'Bi','Bismuth',6,15],[84,'Po','Polonium',6,16],[85,'At','Astatine',6,17],[86,'Rn','Radon',6,18],
+[87,'Fr','Francium',7,1],[88,'Ra','Radium',7,2],[104,'Rf','Rutherfordium',7,4],[105,'Db','Dubnium',7,5],[106,'Sg','Seaborgium',7,6],[107,'Bh','Bohrium',7,7],[108,'Hs','Hassium',7,8],[109,'Mt','Meitnerium',7,9],[110,'Ds','Darmstadtium',7,10],[111,'Rg','Roentgenium',7,11],[112,'Cn','Copernicium',7,12],[113,'Nh','Nihonium',7,13],[114,'Fl','Flerovium',7,14],[115,'Mc','Moscovium',7,15],[116,'Lv','Livermorium',7,16],[117,'Ts','Tennessine',7,17],[118,'Og','Oganesson',7,18]
+];
+const fEls=[[57,'La','Lanthanum'],[58,'Ce','Cerium'],[59,'Pr','Praseodymium'],[60,'Nd','Neodymium'],[61,'Pm','Promethium'],[62,'Sm','Samarium'],[63,'Eu','Europium'],[64,'Gd','Gadolinium'],[65,'Tb','Terbium'],[66,'Dy','Dysprosium'],[67,'Ho','Holmium'],[68,'Er','Erbium'],[69,'Tm','Thulium'],[70,'Yb','Ytterbium'],[71,'Lu','Lutetium'],[89,'Ac','Actinium'],[90,'Th','Thorium'],[91,'Pa','Protactinium'],[92,'U','Uranium'],[93,'Np','Neptunium'],[94,'Pu','Plutonium'],[95,'Am','Americium'],[96,'Cm','Curium'],[97,'Bk','Berkelium'],[98,'Cf','Californium'],[99,'Es','Einsteinium'],[100,'Fm','Fermium'],[101,'Md','Mendelevium'],[102,'No','Nobelium'],[103,'Lr','Lawrencium']];
+
+function renderPeriodic(){const g=document.getElementById('periodicGrid');if(g.children.length)return;for(let r=1;r<=7;r++){for(let c=1;c<=18;c++){const e=elements.find(x=>x[3]===r&&x[4]===c);const d=document.createElement('div');if(e){d.className='pt-cell';d.setAttribute('aria-label',e[2]+', '+e[1]+', atomic number '+e[0]);d.innerHTML='<span class="z">'+e[0]+'</span><span class="sym">'+e[1]+'</span><span class="nm">'+e[2]+'</span>'}else{d.className='pt-gap'}g.appendChild(d)}}const label1=document.createElement('div');label1.className='f-row-label';label1.textContent='Lanthanides';g.appendChild(label1);fEls.slice(0,15).forEach(e=>{const d=document.createElement('div');d.className='pt-cell';d.setAttribute('aria-label',e[2]+', '+e[1]+', atomic number '+e[0]);d.innerHTML='<span class="z">'+e[0]+'</span><span class="sym">'+e[1]+'</span><span class="nm">'+e[2]+'</span>';g.appendChild(d)});const label2=document.createElement('div');label2.className='f-row-label';label2.textContent='Actinides';g.appendChild(label2);fEls.slice(15).forEach(e=>{const d=document.createElement('div');d.className='pt-cell';d.setAttribute('aria-label',e[2]+', '+e[1]+', atomic number '+e[0]);d.innerHTML='<span class="z">'+e[0]+'</span><span class="sym">'+e[1]+'</span><span class="nm">'+e[2]+'</span>';g.appendChild(d)})}
+
+
+
+document.getElementById('btnStart').addEventListener('click',()=>{if(session){if(currentScreen==='screen-export'){renderExport();showScreen('screen-export')}else{renderProblem();showScreen('screen-practice')}}else startNew()});
+document.getElementById('btnRestart').addEventListener('click',()=>{if(confirm('Start a new 9-problem set and clear the current progress?')){clearSaved();session=null;metrics=null;startNew()}});
+document.getElementById('btnHome').addEventListener('click',()=>{showScreen('screen-intro');updateStart()});
+document.getElementById('btnNewSet').addEventListener('click',()=>{clearSaved();session=null;metrics=null;startNew()});
+document.getElementById('btnDownload').addEventListener('click',()=>openModal('exportModal','exportName'));document.getElementById('btnPrint').addEventListener('click',()=>window.print());
+document.getElementById('btnCancelExport').addEventListener('click',()=>closeModal('exportModal'));document.getElementById('btnConfirmExport').addEventListener('click',()=>{downloadReport();closeModal('exportModal')});
+document.getElementById('btnPeriodic').addEventListener('click',()=>{renderPeriodic();openModal('periodicModal','btnClosePeriodic')});document.getElementById('btnClosePeriodic').addEventListener('click',()=>closeModal('periodicModal'));
+document.querySelectorAll('.modal-overlay').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id)}));
+function openModal(id,focusId){lastFocus=document.activeElement;document.getElementById(id).classList.add('show');document.getElementById(focusId)?.focus()}
+function closeModal(id){document.getElementById(id).classList.remove('show');lastFocus?.focus()}
+document.addEventListener('keydown',e=>{const open=document.querySelector('.modal-overlay.show');if(!open)return;if(e.key==='Escape'){closeModal(open.id);return}if(e.key==='Tab'){const f=[...open.querySelectorAll('button,input,[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled);if(!f.length)return;const first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
+restore();updateStart();
+})();
+</script>
+</body>
+</html>
